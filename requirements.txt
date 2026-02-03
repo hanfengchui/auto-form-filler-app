@@ -1,0 +1,16 @@
+# UI Framework
+PyQt6>=6.6.0
+PyQt6-WebEngine>=6.6.0
+
+# Browser Automation
+playwright>=1.40.0
+
+# AI Service
+requests>=2.31.0
+
+# Utilities
+pydantic>=2.5.0
+cryptography>=41.0.0
+
+# Build & Package
+pyinstaller>=6.3.0

@@ -1,0 +1,173 @@
+{
+  "personal.name": [
+    "name", "realname", "real_name", "fullname", "full_name", "username",
+    "姓名", "真实姓名", "名字", "您的姓名", "用户名", "本人姓名"
+  ],
+  "personal.gender": [
+    "gender", "sex", "性别"
+  ],
+  "personal.birthday": [
+    "birthday", "birth", "birthdate", "birth_date", "dob", "dateofbirth",
+    "出生日期", "生日", "出生年月", "出生年月日"
+  ],
+  "personal.idCard": [
+    "idcard", "id_card", "idno", "id_no", "id_number", "idnumber",
+    "identity", "identityno", "identitynumber", "sfz", "sfzh",
+    "身份证", "身份证号", "身份证号码", "证件号", "证件号码"
+  ],
+  "personal.phone": [
+    "phone", "mobile", "tel", "telephone", "cellphone", "cell_phone",
+    "phonenumber", "phone_number", "mobilephone", "mobile_phone",
+    "手机", "电话", "手机号", "联系电话", "手机号码", "联系方式", "移动电话"
+  ],
+  "personal.email": [
+    "email", "mail", "e-mail", "e_mail", "emailaddress", "email_address",
+    "邮箱", "电子邮箱", "邮件", "电子邮件"
+  ],
+  "personal.ethnicity": [
+    "nation", "ethnic", "ethnicity", "nationality", "minzu", "mz",
+    "民族", "族别"
+  ],
+  "personal.politicalStatus": [
+    "political", "party", "politics", "politicalstatus", "political_status", "zzmm",
+    "政治面貌", "政治", "面貌"
+  ],
+  "personal.maritalStatus": [
+    "marriage", "marry", "married", "marital", "maritalstatus", "marital_status",
+    "婚姻", "婚姻状况", "婚否"
+  ],
+  "personal.hometown": [
+    "hometown", "native", "nativeplace", "native_place", "birthplace", "jiguan",
+    "hukou", "huji", "hukousuozaidi",
+    "籍贯", "户籍", "户籍所在地", "出生地", "户口所在地", "户口", "户籍地"
+  ],
+  "personal.address": [
+    "address", "addr", "location", "homeaddress", "home_address",
+    "currentaddress", "current_address", "residentialaddress",
+    "地址", "现住址", "居住地址", "住址", "详细地址", "通讯地址", "联系地址", "家庭住址"
+  ],
+  "personal.postalCode": [
+    "postcode", "zipcode", "zip_code", "postalcode", "postal_code", "zip",
+    "邮编", "邮政编码"
+  ],
+  "personal.age": [
+    "age", "年龄"
+  ],
+  "personal.height": [
+    "height", "身高"
+  ],
+  "personal.weight": [
+    "weight", "体重"
+  ],
+  "education.degree": [
+    "education", "degree", "xueli", "educationlevel", "education_level",
+    "学历", "最高学历", "文化程度", "学历层次"
+  ],
+  "education.school": [
+    "school", "university", "college", "academy", "institution",
+    "schoolname", "school_name", "universityname",
+    "学校", "毕业院校", "毕业学校", "院校", "大学", "院校名称"
+  ],
+  "education.major": [
+    "major", "specialty", "profession", "subject", "zhuanye",
+    "专业", "所学专业", "专业名称", "主修专业"
+  ],
+  "education.enrollmentDate": [
+    "enrollment", "enroll", "enrollmentdate", "enrollment_date", "rxrq",
+    "入学日期", "入学时间", "入学年月"
+  ],
+  "education.graduationDate": [
+    "graduation", "graduate", "graduationdate", "graduation_date", "byrq",
+    "毕业日期", "毕业时间", "毕业年月"
+  ],
+  "education.studyMode": [
+    "studymode", "study_mode", "studytype", "study_type",
+    "学习形式", "学制", "学习方式"
+  ],
+  "education.degreeType": [
+    "degreetype", "degree_type", "xuewei", "academicdegree",
+    "学位", "学位类型", "授予学位"
+  ],
+  "work.company": [
+    "company", "employer", "corp", "corporation", "companyname", "company_name",
+    "workplace", "workunit", "work_unit", "organization",
+    "公司", "工作单位", "单位名称", "企业", "单位", "工作单位名称"
+  ],
+  "work.department": [
+    "department", "dept", "division",
+    "部门", "所在部门"
+  ],
+  "work.position": [
+    "position", "job", "title", "jobtitle", "job_title", "post",
+    "职位", "岗位", "职务", "职称", "工作岗位"
+  ],
+  "work.startDate": [
+    "startdate", "start_date", "joindate", "join_date", "entrydate", "entry_date",
+    "入职日期", "开始日期", "入职时间", "参加工作时间"
+  ],
+  "work.endDate": [
+    "enddate", "end_date", "leavedate", "leave_date", "departuredate",
+    "离职日期", "结束日期", "离职时间"
+  ],
+  "work.responsibilities": [
+    "duty", "responsibility", "responsibilities", "jobdesc", "jobdescription",
+    "job_description", "workdesc", "work_description",
+    "职责", "工作内容", "工作描述", "岗位职责"
+  ],
+  "work.salary": [
+    "salary", "income", "wage", "pay", "compensation",
+    "薪资", "薪水", "工资", "月薪", "薪酬"
+  ],
+  "skills.languages": [
+    "language", "languages", "foreignlanguage", "foreign_language",
+    "语言", "外语", "英语", "语言能力"
+  ],
+  "skills.certificates": [
+    "certificate", "cert", "certification", "qualification", "license",
+    "证书", "资格证", "资质", "执业资格"
+  ],
+  "skills.computerSkills": [
+    "computer", "it", "skill", "skills", "computerskill", "computer_skill",
+    "计算机", "电脑", "技能", "计算机水平"
+  ],
+  "emergency.contactName": [
+    "emergency", "emergencycontact", "emergency_contact", "emergencyname",
+    "紧急联系人", "紧急联系人姓名"
+  ],
+  "emergency.contactPhone": [
+    "emergencyphone", "emergency_phone", "emergencytel", "emergency_tel",
+    "紧急联系人电话", "紧急联系电话"
+  ],
+  "emergency.relationship": [
+    "relationship", "relation", "emergencyrelation",
+    "关系", "与本人关系"
+  ],
+  "files.avatar": [
+    "photo", "avatar", "portrait", "headphoto", "head_photo", "picture",
+    "profilephoto", "profile_photo", "照片", "证件照", "头像", "个人照片", "免冠照"
+  ],
+  "files.idCardFront": [
+    "idcard_front", "idcardfront", "front", "idfront",
+    "身份证正面", "身份证人像面", "人像面"
+  ],
+  "files.idCardBack": [
+    "idcard_back", "idcardback", "back", "idback",
+    "身份证背面", "身份证国徽面", "国徽面"
+  ],
+  "files.diploma": [
+    "diploma", "graduation_cert", "graduationcert", "diplomaphoto",
+    "毕业证", "毕业证书", "毕业证照片"
+  ],
+  "files.degreeCert": [
+    "degree_cert", "degreecert", "degreephoto",
+    "学位证", "学位证书", "学位证照片"
+  ],
+  "files.resume": [
+    "resume", "cv", "curriculum", "resumefile", "resume_file",
+    "简历", "个人简历", "简历文件"
+  ],
+  "files.certificates": [
+    "certificate", "cert", "certfile", "cert_file",
+    "证书", "资格证书", "证书文件"
+  ]
+}
